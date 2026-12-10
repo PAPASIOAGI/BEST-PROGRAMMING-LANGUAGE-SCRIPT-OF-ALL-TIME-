@@ -1,0 +1,1 @@
+HelloWorld("cat\n")
